@@ -1,0 +1,122 @@
+{
+  "agent": "screener",
+  "candidate_name": "ezam",
+  "timestamp": "2026-03-15T13:09:50.477610",
+  "scores": {
+    "technical": 88,
+    "leadership": 80,
+    "culture": 82,
+    "communication": 78,
+    "weighted_total": 83.4,
+    "rationale": "Scored from credibility baseline (demo mode).",
+    "_source": "fallback"
+  },
+  "decision": {
+    "decision": "HIRE",
+    "confidence": "MEDIUM-HIGH",
+    "rationale": "Candidate meets requirements with minor gaps.",
+    "weighted_score": 83.4
+  },
+  "next_steps": [
+    "Candidate meets requirements with minor gaps."
+  ],
+  "shield_report": {
+    "resume_scan": {
+      "label": "resume.json",
+      "timestamp": "2026-03-15T13:09:46.183243",
+      "clean": true,
+      "threat_count": 0,
+      "patterns_matched": [],
+      "action": "PASS"
+    },
+    "jd_scan": {
+      "label": "job_description.txt",
+      "timestamp": "2026-03-15T13:09:46.183392",
+      "clean": true,
+      "threat_count": 0,
+      "patterns_matched": [],
+      "action": "PASS"
+    },
+    "pipeline_cleared": true
+  },
+  "trace": [
+    {
+      "timestamp": "2026-03-15T13:09:46.179139",
+      "phase": "INIT",
+      "message": "Screener starting",
+      "status": "ok"
+    },
+    {
+      "timestamp": "2026-03-15T13:09:46.181798",
+      "phase": "INIT",
+      "message": "ADK unavailable (LiteLLM support requires: pip install google-adk[extensions])",
+      "status": "info"
+    },
+    {
+      "timestamp": "2026-03-15T13:09:46.182098",
+      "phase": "A2A",
+      "message": "Received ResearchResult for ezam",
+      "status": "ok"
+    },
+    {
+      "timestamp": "2026-03-15T13:09:46.182270",
+      "phase": "SHIELD",
+      "message": "Running injection scan",
+      "status": "ok"
+    },
+    {
+      "timestamp": "2026-03-15T13:09:46.183425",
+      "phase": "SHIELD",
+      "message": "Resume CLEAN",
+      "status": "ok"
+    },
+    {
+      "timestamp": "2026-03-15T13:09:46.183546",
+      "phase": "SHIELD",
+      "message": "JD CLEAN",
+      "status": "ok"
+    },
+    {
+      "timestamp": "2026-03-15T13:09:46.183807",
+      "phase": "GEMINI",
+      "message": "Scoring attempt 1",
+      "status": "info"
+    },
+    {
+      "timestamp": "2026-03-15T13:09:46.323993",
+      "phase": "GEMINI",
+      "message": "Error attempt 1: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 13.692087625s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, violations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"\n  quota_id: \"GenerateContentInputTokensPerModelPerMinute-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\n, retry_delay {\n  seconds: 13\n}\n]",
+      "status": "retry"
+    },
+    {
+      "timestamp": "2026-03-15T13:09:48.325458",
+      "phase": "GEMINI",
+      "message": "Scoring attempt 2",
+      "status": "info"
+    },
+    {
+      "timestamp": "2026-03-15T13:09:48.413202",
+      "phase": "GEMINI",
+      "message": "Error attempt 2: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 11.604016392s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, violations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"\n  quota_id: \"GenerateContentInputTokensPerModelPerMinute-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\n, retry_delay {\n  seconds: 11\n}\n]",
+      "status": "retry"
+    },
+    {
+      "timestamp": "2026-03-15T13:09:50.414011",
+      "phase": "GEMINI",
+      "message": "Scoring attempt 3",
+      "status": "info"
+    },
+    {
+      "timestamp": "2026-03-15T13:09:50.476594",
+      "phase": "GEMINI",
+      "message": "Error attempt 3: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 9.535037704s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, violations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"\n  quota_id: \"GenerateContentInputTokensPerModelPerMinute-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\n, retry_delay {\n  seconds: 9\n}\n]",
+      "status": "retry"
+    },
+    {
+      "timestamp": "2026-03-15T13:09:50.477481",
+      "phase": "DECISION",
+      "message": "HIRE \u2014 83.4",
+      "status": "ok"
+    }
+  ]
+}

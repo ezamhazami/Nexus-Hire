@@ -1,0 +1,27 @@
+Qualifications
+
+The ideal candidate should possess:
+
+Strong hands-on experience building backend or platform services using Python
+
+3–5 years of professional software engineering experience, including work on shared or platform services
+
+1–2 years of hands-on experience with AI, ML, or LLM-based systems in production or pre-production environments
+
+Experience with LLM integration patterns, including prompt engineering and RAG workflows
+
+Experience with vector databases (e.g. Milvus) and embedding-based retrieval
+
+Understanding of model serving and inference runtimes (e.g. vLLM or equivalent)
+
+Familiarity with AI gateways and access control patterns for LLMs
+
+Experience integrating with data pipelines (batch and streaming)
+
+Basic understanding of LLMOps and observability concepts for AI systems
+
+Experience working in containerized and Kubernetes-based environments
+
+Familiarity with Git-based workflows and CI/CD pipelines
+
+Strong ownership mindset, collaborative approach, and willingness to learn evolving AI technologies

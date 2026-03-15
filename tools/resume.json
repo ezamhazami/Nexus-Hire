@@ -1,0 +1,35 @@
+{
+  "candidate": {
+    "name": "ezam",
+    "email": "ezamhazami@gmail.com",
+    "phone": "017-8706154",
+    "location": "",
+    "current_role": ""
+  },
+  "raw_text": " \nMUHAMMAD EZAM HAZAMI BIN \nSUHAINI \nBachelor of Computer Science (Honours) \nShah Alam, Selangor \n017-8706154 | ezamhazami@gmail.com | Linkedn : ezamhazami  \n \n \nPROFESSIONAL SUMMARY \nFinal-year Computer Science student specializing in Artificial Intelligence, Machine Learning, and Data Science, with strong hands-on \nexperience in developing end-to-end AI solutions. Certified Google Cloud Professional Machine Learning Engineer, with practical \nexpertise in building and deploying machine learning models, Retrieval -Augmented Generation (RAG) systems, and data -driven \napplications. Experienced in working with Python, TensorFlow, Scikit -learn, Pandas, and SQL, as well as cloud platfo rms including \nGoogle Cloud and Oracle Cloud. Successfully developed AI -powered platforms such as LLM -based academic chatbots and \nclassification models through academic and competition projects. Skilled in data preprocessing, model optimization, backend \ndevelopment with Flask, and containerization using Docker. Passionate about leveraging AI to solve real-world problems and currently \nseeking a 6-month internship in Artificial Intelligence, Machine Learning, or Data Science starting in August 2026  to contribute \ntechnical expertise while continuously growing in a professional environment.  \nEDUCATION \n \nBachelor of Computer Science, University Technology Mara (UiTM), Shah Alam, Selangor                                  (September 2023-Present) \nCGPA: 3.73 Dean\u2019s List: Semester 1, Semester 2, Semester 3, Semester 4 \nFoundation in Engineering, Universiti Teknologi MARA (UiTM), Dengkil, Selangor.                                              (October 2022-July 2023) \nCGPA: 3.81 Dean\u2019s List: Semester 1 \nTECHNICAL SKILLS \n \n Programming Language & Framework: C++, C, Python, HTML, CSS, JavaScript, Kotlin, React, Tailwind CSS, PHP \n Artificial Intelligence: AI Agent, Generative AI, Prompt Engineering, Large Language Model (LLM), Retrieval Augmented Generation (RAG)   \n Machine Learning: TensorFlow, Scikit-Learn, Pandas, NumPy, Seaborn, Matplotlib, Google Cloud AutoML  \n Development Environments (IDEs): Android Studio, Jupyter Notebook, Google Colab, VS Code \n Database & Cloud Platforms: MySQL, Supabase, Google BigQuery, Google Cloud Platform (GCP), Oracle Cloud Infrastructure (OCI)        \n Tools & DevOps: Vercel, Docker, Kubernetes, Git, GitHub, MLOps, CI/CD  \n Languages: Bahasa Malaysia (Native), English (Fluent)                                                 \n \nWORK EXPERIENCES \n \n HP Malaysia Sdn Bhd                                              (September 2024) \n Sales Assistant \n\u2022 Achieved over RM70,000 in total sales by providing expert product consultations for HP laptops and printers. \n\u2022 Managed end-to-end inventory operations, including stock intake (kick-in), regular stock audits, and inventory replenishment. \n\u2022 Delivered technical support and troubleshooting for customer laptop issues, enhancing customer satisfaction and brand loyalty. \n\u2022 Guided customers through the sales funnel, from initial inquiry to final transaction, tailoring recommendations to specific user needs. \n \n Ninjaz Sdn Bhd                                (June 2023- August 2023) \n       Retail Assistant \n\u2022 Performed high-precision installations of screen protectors for various devices, including iPhones, Android \nsmartphones, and iPads. \n\u2022 Provided personalized product recommendations to customers by identifying their specific mobile and tablet \naccessory needs. \n \nCERTIFICATION & AWARDS \n \n\u2022 Google Cloud Certified: Professional Machine Learning Engineer, Associate Data Practitioner, Project Management Professional, Advance  \nData Analytics \n\u2022 Oracle Cloud Certified: Data Science Professional, Generative AI Professional, DevOps Professional  \n\u2022 Microsoft: Develop AI solution in Azure \n\u2022 Bronze Award in FSKM Innovation Talent 2025 for IIDEX 2025 \n\u2022 Python Programming Top Coder Malaysia 2025 \n\u2022 AI, Machine Learning, Data Science Bootcamp \n \n \n \n\nPROJECTS \n \nAn Intelligent Business Recommendation System Integrating Geospatial Data and Chatbot Assistance                      (October 2025-Present) \n Final Year Project Univeriti Teknologi Mara \n\u2022 Conversational AI: Integrated a chatbot interface (built with Python/Flask and the Gemini API) to allow users to query data using  \nnatural language, making complex analytics accessible to non-technical users. \n\u2022 Geospatial Analysis: Utilizes location-based data to visualize and analyze geographic variables affecting business viability. \n\u2022 Intelligent Recommendations: Employs Machine Learning algorithms (such as Random Forest) to classify and rank potential  \nbusiness sites.  \n \nEduplace (RAG Based AI Academic Platform) | HTML, PHP, Python, Flask, RAG, Generative AI                     (August 2025-September 2025) \n CodeNection 2025 Hackathon \n\u2022 Developed an end-to-end AI ecosystem featuring an Academic Chatbot, AI Summarizer, and RAG-based PDF Q&A system using  \nPython, Flask, and local LLMs (phi-3-mini). \n\u2022 Implem",
+  "skills": {
+    "extracted": [
+      "python",
+      "java",
+      "go",
+      "javascript",
+      "c++",
+      "react",
+      "flask",
+      "gcp",
+      "azure",
+      "kubernetes",
+      "docker",
+      "sql",
+      "tensorflow",
+      "machine learning"
+    ]
+  },
+  "years_experience": 0,
+  "certifications": [
+    "\u2022 Microsoft: Develop AI solution in Azure",
+    "CodeNection 2025 Hackathon"
+  ],
+  "experience": [],
+  "red_flags": []
+}
